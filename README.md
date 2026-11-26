@@ -1,94 +1,160 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=3B82F6&center=true&vCenter=true&width=650&lines=Hi+%F0%9F%91%8B%2C+I'm+Muhammad+Osama;MERN+Stack+Developer;Building+Full-Stack+Projects+%F0%9F%9A%80" alt="Typing SVG" />
-</h1>
 
-<p align="center">
-  <em>Building clean code. Learning every day. Growing step by step.</em>
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="mailto:anweru98@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/muhammad-osama-125213292/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/usamaanwr/">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+# Muhammad Osama
 
----
+### Full-Stack Developer • React • Next.js • Node.js
 
-## 👨‍💻 About Me
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=22D3EE&center=true&vCenter=true&width=650&lines=Building+modern+web+applications;Turning+ideas+into+working+products;Learning%2C+building+and+improving" alt="Typing animation" />
 
-I'm a **MERN Stack Developer** and a **BS Computer Science** student at Virtual University of Pakistan, focused on building full-stack web applications from the ground up — database design, backend logic, and the frontend that connects to it.
+<br/>
 
-I learned the MERN stack through **Saylani Mass IT Training (SMIT)**, where I completed a full-stack web development course (Feb 2025 – April 2026), building a solid foundation in **React, Node.js, Express, and database design**.
+<a href="https://muhamamd-osama-portfolio-ziuy.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=22D3EE" alt="Portfolio"/>
+</a>
+<a href="https://www.linkedin.com/in/osamadev-builds/">
+  <img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=22D3EE" alt="LinkedIn"/>
+</a>
+<a href="mailto:osamadev48@gmail.com">
+  <img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=22D3EE" alt="Email"/>
+</a>
 
-I don't have formal industry/internship experience yet — but I make up for it by building complete, production-style projects on my own: designing the database, writing the backend from scratch, handling authentication properly, and connecting it all to a real frontend. I treat every project like it has to work in production, not just run on my machine.
+<br/><br/>
 
-- 🎓 Trained at **Saylani Mass IT Training** — full MERN stack course
-- 🏗️ Comfortable across the stack: **React/Next.js** on the frontend, **Node.js/Express** on the backend, **PostgreSQL + Prisma** for data
-- 🔐 Have hands-on experience with real auth systems (JWT, refresh tokens, OTP-based flows) — not just tutorials
-- 🎯 Looking for an **internship or junior developer role** to apply what I've built on my own to a real team and real users
-- 💡 I believe in **consistency over speed** — building strong fundamentals first
+<img src="https://komarev.com/ghpvc/?username=usamaanwr&label=Profile+Views&color=0891B2&style=flat" alt="Profile views"/>
+
+</div>
 
 ---
 
-## 🛠️ Tech Stack
+## About Me
 
-### Frontend
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-</p>
+I'm a full-stack developer based in **Karachi, Pakistan**, currently pursuing a BS in Computer Science at Virtual University.
 
-### Backend
-<p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" />
-</p>
+I completed my MERN Stack training at **Saylani Mass IT Training (SMIT)** and have been building web applications using React, Next.js, Node.js, Express, and databases.
 
-### Tools & Platforms
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
-</p>
+I enjoy working on both frontend interfaces and backend logic. My projects have helped me gain practical experience with authentication, API development, database integration, and deployment. I've also built a live business website for a local client.
+
+I'm currently looking for a **junior developer or internship opportunity** where I can contribute to real projects, work with other developers, and continue improving my skills.
+
+- 📍 Based in Karachi, Pakistan
+- 💻 Building full-stack web applications
+- 🔐 Interested in backend development, authentication, and APIs
+- 🎓 BSCS Student — Virtual University of Pakistan
+- 🤝 Open to junior developer and internship roles
 
 ---
 
-## 🎯 Current Focus
+## Technologies I Work With
 
+<div align="center">
+
+**Frontend Development**
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,redux,tailwind&perline=8" alt="Frontend stack"/>
+
+<br/>
+
+**Backend & Databases**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,prisma,supabase&perline=6" alt="Backend stack"/>
+
+<br/>
+
+**Tools & Deployment**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel&perline=5" alt="Development tools"/>
+
+</div>
+
+---
+
+## Selected Work
+
+### 01 — Arco Bath
+
+**Client Website · Business & Product Showcase**
+
+A responsive website developed for a Pakistani sanitary ware business. The website presents its product collections, company information, and contact details in a clean, accessible layout.
+
+**My contribution**
+- Developed the website for a real client
+- Built responsive page layouts
+- Created product showcase and business sections
+- Delivered a live website for public use
+
+**[View Live Website](https://arco-bath.com/)**
+
+---
+
+### 02 — ExpenseTrack
+
+**Next.js · TypeScript · Supabase · PWA**
+
+A personal finance application for tracking expenses and managing budgets.
+
+**Key features**
+- User authentication
+- Expense and transaction management
+- Dynamic budget calculations
+- Financial statement exports
+- Progressive Web App functionality
+
+**[Live Demo](https://expense-tracker-9cu8.vercel.app/) · [Source Code](https://github.com/usamaanwr/expense-tracker)**
+
+---
+
+### 03 — Authentication System
+
+**React · Express · MongoDB · JWT**
+
+A full-stack authentication application built to practice secure user access and backend development.
+
+**Key features**
+- JWT access and refresh tokens
+- HTTP-only cookie authentication
+- Server-side input validation
+- Cloudinary avatar uploads
+- Responsive authentication forms
+
+**[Live Demo](https://authentication-rose-eight.vercel.app/) · [Source Code](https://github.com/usamaanwr/authentication)**
+
+---
+
+## What I'm Working On
+
+```text
+Frontend      → React, Next.js, TypeScript
+Backend       → Node.js, Express, REST APIs
+Databases     → MongoDB, PostgreSQL, Prisma
+Engineering   → Authentication, API design, clean code
+Currently     → Improving full-stack development skills
 ```
-✔ Writing modular and structured backend code
-✔ Understanding server-side architecture
-✔ Practicing PostgreSQL schema design with Prisma
-✔ Learning REST API principles deeply
-✔ Building full-stack projects to strengthen my portfolio
-```
-
-## 🎓 Career Objective
-
-I am a **BSCS student** looking for an **internship or junior developer role** where I can:
-
-- 💼 Turn my self-built project experience into real, team-based experience
-- 🧠 Learn from experienced developers and industry best practices
-- ⚙️ Deepen my backend engineering and system design skills
-- 🤝 Contribute with consistency, ownership, and a genuine will to learn
 
 ---
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=usamaanwr&label=Profile+Views&color=3B82F6&style=flat" />
-</p>
+## GitHub Activity
 
-<p align="center"><em>"Every line of code is a step forward."</em></p>
+<div align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=usamaanwr&show_icons=true&theme=github_dark&hide_border=true&title_color=22D3EE&icon_color=22D3EE" alt="GitHub statistics"/>
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=usamaanwr&layout=compact&theme=github_dark&hide_border=true&title_color=22D3EE" alt="Most used languages"/>
+
+</div>
+
+---
+
+## Let's Connect
+
+I'm open to internship and junior developer opportunities, as well as collaborations on web development projects.
+
+<div align="center">
+
+**[Portfolio](https://muhamamd-osama-portfolio-ziuy.vercel.app/) • [LinkedIn](https://www.linkedin.com/in/osamadev-builds/) • [GitHub](https://github.com/usamaanwr) • [Email](mailto:osamadev48@gmail.com)**
+
+<br/>
+
+*Building, learning, and improving — one project at a time.*
+
+</div>
