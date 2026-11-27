@@ -71,53 +71,26 @@ I'm currently looking for a **junior developer or internship opportunity** where
 
 ## Selected Work
 
-### 01 — Arco Bath
 
-**Client Website · Business & Product Showcase**
+<h2>🌐 Explore My Portfolio</h2>
 
-A responsive website developed for a Pakistani sanitary ware business. The website presents its product collections, company information, and contact details in a clean, accessible layout.
+<p>
+  I've built a personal portfolio where you can explore
+  my development work, technical skills, and experience.
+</p>
 
-**My contribution**
-- Developed the website for a real client
-- Built responsive page layouts
-- Created product showcase and business sections
-- Delivered a live website for public use
+<p>
+  The website includes my full-stack projects, a live
+  client website, technologies I work with, and ways
+  to get in touch.
+</p>
 
-**[View Live Website](https://arco-bath.com/)**
+<p align="center">
+  <a href="https://muhamamd-osama-portfolio-ziuy.vercel.app/">
+    <b>View My Work →</b>
+  </a>
+</p>
 
----
-
-### 02 — ExpenseTrack
-
-**Next.js · TypeScript · Supabase · PWA**
-
-A personal finance application for tracking expenses and managing budgets.
-
-**Key features**
-- User authentication
-- Expense and transaction management
-- Dynamic budget calculations
-- Financial statement exports
-- Progressive Web App functionality
-
-**[Live Demo](https://expense-tracker-9cu8.vercel.app/) · [Source Code](https://github.com/usamaanwr/expense-tracker)**
-
----
-
-### 03 — Authentication System
-
-**React · Express · MongoDB · JWT**
-
-A full-stack authentication application built to practice secure user access and backend development.
-
-**Key features**
-- JWT access and refresh tokens
-- HTTP-only cookie authentication
-- Server-side input validation
-- Cloudinary avatar uploads
-- Responsive authentication forms
-
-**[Live Demo](https://authentication-rose-eight.vercel.app/) · [Source Code](https://github.com/usamaanwr/authentication)**
 
 ---
 
